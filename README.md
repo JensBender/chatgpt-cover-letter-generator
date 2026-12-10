@@ -56,7 +56,6 @@ Streamline your job application process and increase your chances of landing int
 [![Python][Python-badge]][Python-url]
 [![Requests][Requests-badge]][Requests-url]
 [![Beautiful Soup][BeautifulSoup-badge]][BeautifulSoup-url]
-[![Jupyter Notebook][JupyterNotebook-badge]][JupyterNotebook-url]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -284,5 +283,3 @@ This project was made possible with the help of the following resources and tuto
 [Requests-url]: https://requests.readthedocs.io/
 [BeautifulSoup-badge]: https://img.shields.io/badge/Beautiful%20Soup-4B8BBE?style=for-the-badge
 [BeautifulSoup-url]: https://www.crummy.com/software/BeautifulSoup/
-[JupyterNotebook-badge]: https://img.shields.io/badge/Jupyter-F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white
-[JupyterNotebook-url]: https://jupyter.org/
