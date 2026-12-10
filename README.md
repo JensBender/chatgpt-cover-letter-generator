@@ -13,9 +13,6 @@ Built a workflow that extracts key information from job postings via web scrapin
 <ol>
   <li>
     <a href="#-about-the-project">About The Project</a>
-    <ul>
-      <li><a href="#️-built-with">Built With</a></li>
-    </ul>
   </li>
   <li>
     <a href="#-usage">Usage</a>
@@ -54,12 +51,12 @@ Project Highlights:
 
 Streamline your job application process and increase your chances of landing interviews with professionally crafted cover letters that effectively showcase your qualifications.
 
-### 🛠️ Built With
-- [![ChatGPT][ChatGPT-badge]][ChatGPT-url]
-- [![Python][Python-badge]][Python-url]
-- [![Requests][Requests-badge]][Requests-url]
-- [![Beautiful Soup][BeautifulSoup-badge]][BeautifulSoup-url]
-- [![Jupyter Notebook][JupyterNotebook-badge]][JupyterNotebook-url]
+🛠️ **Built With**  
+[![ChatGPT][ChatGPT-badge]][ChatGPT-url]
+[![Python][Python-badge]][Python-url]
+[![Requests][Requests-badge]][Requests-url]
+[![Beautiful Soup][BeautifulSoup-badge]][BeautifulSoup-url]
+[![Jupyter Notebook][JupyterNotebook-badge]][JupyterNotebook-url]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
