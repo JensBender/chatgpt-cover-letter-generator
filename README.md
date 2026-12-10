@@ -5,7 +5,7 @@
 <img src="images/header_image.png">
 
 <!-- SHORT SUMMARY  -->
-Built a workflow that extracts key information from job postings via web scraping and uses the OpenAI API to generate and refine customized cover letters, aligning personal qualifications with job requirements.
+Built a workflow that extracts key information from job postings via web scraping and uses the OpenAI API to generate and refine cover letters tailored to each job.
 
 ---
 
