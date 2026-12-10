@@ -51,6 +51,8 @@ Project Highlights:
 
 Streamline your job application process and increase your chances of landing interviews with professionally crafted cover letters that effectively showcase your qualifications.
 
+<br>
+
 🛠️ **Built With**  
 [![ChatGPT][ChatGPT-badge]][ChatGPT-url]
 [![Python][Python-badge]][Python-url]
